@@ -8,7 +8,8 @@
 [population-2030-2040.xlsx](https://github.com/k343497/PowerBI/files/12090173/population-2030-2040.xlsx)
 
 ## *Date Format introduction*
-[dates.csv](https://github.com/k343497/PowerBI/files/12090174/dates.csv)
+[dates.csv](https://github.com/k343497/PowerBI/files/12090174/dates.csv)\
+![image](https://github.com/k343497/PowerBI/assets/22550212/d3d22af9-c517-4a49-9ba9-d7b30fe3daee)
 
 ## *Country Code*
 [Calculated-Columns-Revenue.csv](https://github.com/k343497/PowerBI/files/12091799/Calculated-Columns-Revenue.csv)\
