@@ -20,6 +20,7 @@
 
 ## *Assignment 1*
 [Download Assignment 1 PBI File](https://drive.google.com/file/d/1TB3_Gsu66DMDQEvoYSvLAO1Z7CFh8Tsk/view?usp=drive_link)\
+![image](https://github.com/k343497/PowerBI/assets/22550212/4a5997d8-1029-48af-80d3-59d74dbcf791)\
 [assignment-1-instructions.docx](https://github.com/k343497/PowerBI/files/12097937/assignment-1-instructions.docx)\
 Source File:\
 [Apple-Part1.csv](https://github.com/k343497/PowerBI/files/12097946/Apple-Part1.csv)\
