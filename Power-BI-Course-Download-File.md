@@ -8,3 +8,8 @@
 
 ## *Date Format introduction*
 [dates.csv](https://github.com/k343497/PowerBI/files/12090174/dates.csv)
+
+## *Country Code**
+[Calculated-Columns-Revenue.csv](https://github.com/k343497/PowerBI/files/12091799/Calculated-Columns-Revenue.csv)\
+[Calculated-Columns-Units.csv](https://github.com/k343497/PowerBI/files/12091800/Calculated-Columns-Units.csv)\
+[codes.txt](https://github.com/k343497/PowerBI/files/12091801/codes.txt)
