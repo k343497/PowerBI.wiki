@@ -1,3 +1,4 @@
+# *Day 1*
 ## *Power Query data refine and setting introduction*
 [gdp-countries.xlsx](https://github.com/k343497/PowerBI/files/12090170/gdp-countries.xlsx)
 
@@ -9,9 +10,21 @@
 ## *Date Format introduction*
 [dates.csv](https://github.com/k343497/PowerBI/files/12090174/dates.csv)
 
-## *Country Code**
+## *Country Code*
 [Calculated-Columns-Revenue.csv](https://github.com/k343497/PowerBI/files/12091799/Calculated-Columns-Revenue.csv)\
 [Calculated-Columns-Units.csv](https://github.com/k343497/PowerBI/files/12091800/Calculated-Columns-Units.csv)\
 [codes.txt](https://github.com/k343497/PowerBI/files/12091801/codes.txt)
 
-## *Day 2**
+# *Day 2*
+[Download the Day2-Start PBI file](https://drive.google.com/file/d/1SYSEI1fBebmpgCiLr4G4zaJvrbW6YhSD/view?usp=drive_link)\
+
+## *Assignment 1*
+[Download Assignment 1 PBI File](https://drive.google.com/file/d/1TB3_Gsu66DMDQEvoYSvLAO1Z7CFh8Tsk/view?usp=drive_link)\
+[assignment-1-instructions.docx](https://github.com/k343497/PowerBI/files/12097937/assignment-1-instructions.docx)\
+Source File:
+[Apple-Part1.csv](https://github.com/k343497/PowerBI/files/12097946/Apple-Part1.csv)\
+[Apple-Part2.csv](https://github.com/k343497/PowerBI/files/12097950/Apple-Part2.csv)
+
+
+1. 
+
