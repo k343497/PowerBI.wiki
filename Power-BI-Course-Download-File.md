@@ -16,7 +16,7 @@
 [codes.txt](https://github.com/k343497/PowerBI/files/12091801/codes.txt)
 
 # *Day 2*
-[Download the Day2-Start PBI file](https://drive.google.com/file/d/1SYSEI1fBebmpgCiLr4G4zaJvrbW6YhSD/view?usp=drive_link)\
+[Download the Day2-Start PBI file](https://drive.google.com/file/d/1SYSEI1fBebmpgCiLr4G4zaJvrbW6YhSD/view?usp=drive_link)
 
 ## *Assignment 1*
 [Download Assignment 1 PBI File](https://drive.google.com/file/d/1TB3_Gsu66DMDQEvoYSvLAO1Z7CFh8Tsk/view?usp=drive_link)\
