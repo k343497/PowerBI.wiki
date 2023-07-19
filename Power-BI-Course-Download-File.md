@@ -8,8 +8,7 @@
 [population-2030-2040.xlsx](https://github.com/k343497/PowerBI/files/12090173/population-2030-2040.xlsx)
 
 ## *Date Format introduction*
-[dates.csv](https://github.com/k343497/PowerBI/files/12090174/dates.csv)\
-![image](https://github.com/k343497/PowerBI/assets/22550212/d3d22af9-c517-4a49-9ba9-d7b30fe3daee)
+[dates.csv](https://github.com/k343497/PowerBI/files/12090174/dates.csv)
 
 ## *Country Code*
 [Calculated-Columns-Revenue.csv](https://github.com/k343497/PowerBI/files/12091799/Calculated-Columns-Revenue.csv)\
@@ -17,7 +16,8 @@
 [codes.txt](https://github.com/k343497/PowerBI/files/12091801/codes.txt)
 
 # *Day 2*
-[Download the Day2-Start PBI file](https://drive.google.com/file/d/1SYSEI1fBebmpgCiLr4G4zaJvrbW6YhSD/view?usp=drive_link)
+[Download the Day2-Start PBI file](https://drive.google.com/file/d/1SYSEI1fBebmpgCiLr4G4zaJvrbW6YhSD/view?usp=drive_link)\
+![image](https://github.com/k343497/PowerBI/assets/22550212/d3d22af9-c517-4a49-9ba9-d7b30fe3daee)
 
 ## *Assignment 1*
 [Download Assignment 1 PBI File](https://drive.google.com/file/d/1TB3_Gsu66DMDQEvoYSvLAO1Z7CFh8Tsk/view?usp=drive_link)\
