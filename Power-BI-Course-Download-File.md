@@ -21,10 +21,7 @@
 ## *Assignment 1*
 [Download Assignment 1 PBI File](https://drive.google.com/file/d/1TB3_Gsu66DMDQEvoYSvLAO1Z7CFh8Tsk/view?usp=drive_link)\
 [assignment-1-instructions.docx](https://github.com/k343497/PowerBI/files/12097937/assignment-1-instructions.docx)\
-Source File:
+Source File:\
 [Apple-Part1.csv](https://github.com/k343497/PowerBI/files/12097946/Apple-Part1.csv)\
 [Apple-Part2.csv](https://github.com/k343497/PowerBI/files/12097950/Apple-Part2.csv)
-
-
-1. 
 
