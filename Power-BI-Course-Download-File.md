@@ -27,3 +27,6 @@ Source File:\
 [Apple-Part1.csv](https://github.com/k343497/PowerBI/files/12097946/Apple-Part1.csv)\
 [Apple-Part2.csv](https://github.com/k343497/PowerBI/files/12097950/Apple-Part2.csv)
 
+## *Fix the column order bug*
+[Fix Common Column order bug example](https://drive.google.com/file/d/1mSBtQxynb2MjH634B_IU-vEq80MWv5ZW/view?usp=drive_link)
+
