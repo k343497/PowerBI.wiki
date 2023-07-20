@@ -40,5 +40,5 @@ Dax Ref: https://learn.microsoft.com/en-us/dax/dax-function-reference
 ![image](https://github.com/k343497/PowerBI/assets/22550212/4a5997d8-1029-48af-80d3-59d74dbcf791)\
 [Assignment2.docx](https://github.com/k343497/PowerBI/files/12103785/Assignment2.docx)\
 Source File:\
-[Apple-Part1.csv](https://github.com/k343497/PowerBI/files/12103789/Apple-Part1.csv)
+[Apple-Part1.csv](https://github.com/k343497/PowerBI/files/12103789/Apple-Part1.csv)\
 [Apple-Part2.csv](https://github.com/k343497/PowerBI/files/12103790/Apple-Part2.csv)
