@@ -30,3 +30,5 @@ Source File:\
 ## *Fix the column order bug*
 [Fix Common Column order bug example](https://drive.google.com/file/d/1mSBtQxynb2MjH634B_IU-vEq80MWv5ZW/view?usp=drive_link)
 
+# *M Language and Dax*
+Dax Ref: https://learn.microsoft.com/en-us/dax/dax-function-reference
